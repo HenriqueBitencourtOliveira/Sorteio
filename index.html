@@ -125,8 +125,8 @@
     let players = [];
     
     // Novas definições de cabeças de chave e o Quarteto
-    const CABECAS_DE_CHAVE = ['henrique', 'kauan', 'gordin' ]; 
-    const QUARTETO = { lider: 'henrique', parceiros: ['allan', 'atila', 'lucas']};
+    const CABECAS_DE_CHAVE = ['henrique', 'kauan', 'gordin', 'fellipe' ]; 
+    const QUARTETO = { lider: 'henrique', parceiros: ['allan', 'atila', 'pedrin', 'marlon']};
     const MAX_JOGADORES_POR_TIME = 5;
 
     function handleEnter(e) {
@@ -141,8 +141,8 @@
             alert("Jogador já adicionado!");
             return;
         }
-        if (players.length >= 20) {
-            alert("Máximo de 20 jogadores atingido!");
+        if (players.length >= 25) {
+            alert("Máximo de 25 jogadores atingido!");
             return;
         }
         players.push(nome);
